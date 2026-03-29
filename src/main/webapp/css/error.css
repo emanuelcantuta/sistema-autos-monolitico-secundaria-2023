@@ -1,0 +1,26 @@
+@charset "ISO-8859-1";
+
+body {
+    font-family: bold;
+    font-weight: normal;
+    font-size: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    color: rgb(245, 245, 245);
+    background-color: rgb(28, 84, 117);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+img{
+	max-width: 100%;
+	height: auto;
+}
+
+.container{
+	width: 200px;
+	height: 200px;
+	text-align: center;
+}

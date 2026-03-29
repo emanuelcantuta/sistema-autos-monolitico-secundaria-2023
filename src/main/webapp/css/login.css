@@ -1,0 +1,136 @@
+@charset "ISO-8859-1";
+
+body {
+    font-family: 'Overpass', sans-serif;
+    font-weight: normal;
+    font-size: 100%;
+    color: #446cb7;
+    
+    margin: 0;
+    background-color: #23587c;
+}
+
+.imgauto{
+    background-image: url(../imagenes/logo.jpg);
+    background-size: cover;
+    width: 800px;
+    height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 100px;
+    border-radius: 40px;
+}
+
+#contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    margin: 0;
+    padding: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    width: 100%;
+    height: 100%;
+}
+
+#central {
+    max-width: 320px;
+    width: 100%;
+    margin-right: 400px;
+}
+
+.titulo {
+    font-size: 250%;
+    color:#bbe1fa;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+
+#login {
+    width: 100%;
+    padding: 50px 30px;
+    background-color: #265373;
+    
+    -webkit-box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.15);
+    -moz-box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.15);
+    box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.15);
+    
+    border-radius: 3px 3px 3px 3px;
+    -moz-border-radius: 3px 3px 3px 3px;
+    -webkit-border-radius: 3px 3px 3px 3px;
+    
+    box-sizing: border-box;
+}
+
+#login input {
+    font-family: 'Overpass', sans-serif;
+    font-size: 120%;
+    color: #065a92;
+    
+    display: block;
+    width: 100%;
+    height: 40px;
+    
+    margin-bottom: 10px;
+    padding: 5px 5px 5px 10px;
+    
+    box-sizing: border-box;
+    
+    border: none;
+    border-radius: 3px 3px 3px 3px;
+    -moz-border-radius: 3px 3px 3px 3px;
+    -webkit-border-radius: 3px 3px 3px 3px;
+}
+
+#login input::placeholder {
+    font-family: 'Overpass', sans-serif;
+    color: #b0cbe792;
+}
+
+#login button {
+    font-family: 'Overpass', sans-serif;
+    font-size: 110%;
+    color:#527c97;
+    width: 100%;
+    height: 40px;
+    border: none;
+    
+    border-radius: 3px 3px 3px 3px;
+    -moz-border-radius: 3px 3px 3px 3px;
+    -webkit-border-radius: 3px 3px 3px 3px;
+    
+    background-color: #dbeffc;
+    
+    margin-top: 10px;
+}
+
+#login button:hover {
+    background-color: #0a5580;
+    color:#bbe1fa;
+}
+
+.pie-form {
+    font-size: 95%;
+    text-align: center;    
+    margin-top: 15px;
+}
+
+.pie-form a {
+    display: block;
+    text-decoration: none;
+    color: #b6dcf5;
+    margin-bottom: 5px;
+}
+
+.pie-form a:hover {
+    color: #000406;
+}
+
+.inferior {
+    margin-top: 10px;
+    font-size: 90%;
+    text-align: center;
+}
