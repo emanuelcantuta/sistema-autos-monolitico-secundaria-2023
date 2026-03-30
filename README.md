@@ -23,9 +23,12 @@ El código está estructurado aplicando el patrón **MVC (Modelo-Vista-Controlad
 
 ## ⚙️ Cómo ejecutarlo en local
 
-Al integrar un servidor Tomcat Embebido, el proyecto está autocontenido y no requiere una instalación de servidor externa. 
+Al integrar un servidor Tomcat Embebido, el proyecto está autocontenido y no requiere una instalación de servidor web externa. Solo necesitas configurar la base de datos.
 
-Para ejecutarlo:
-1. Descarga el repositorio y ábrelo en tu IDE de preferencia (NetBeans, IntelliJ, Eclipse).
-2. Sincroniza y compila las dependencias utilizando Maven (`mvn clean install`).
-3. Ejecuta la clase principal `Main.java` ubicada en el paquete `com.config`.
+Para ejecutarlo paso a paso:
+
+1. **Base de datos:** Importa el archivo `.sql` que se encuentra en la carpeta `database/` en tu servidor MySQL local para crear las tablas y cargar los datos de prueba.
+2. **Credenciales:** Verifica que el usuario y la contraseña en la clase `Connexion.java` (dentro de `com.config`) coincidan con las de tu MySQL local.
+3. **Preparar el Proyecto:** Abre el proyecto en tu IDE de preferencia (NetBeans, IntelliJ, Eclipse) y sincroniza las dependencias utilizando Maven (`mvn clean install`).
+4. **Ejecutar:** Haz clic derecho y ejecuta la clase principal `Main.java` ubicada en el paquete `com.config`. 
+5. **Acceder:** Abre tu navegador web y dirígete a `http://localhost:8080`.
